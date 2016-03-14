@@ -24,7 +24,7 @@ Do these things before proceeding
     sudo a2enmod headers
     sudo service apache2 restart
 
-### Install Magerun
+### Install Magerun & add-ons
     cd /var/www/
     curl -L -o n98-magerun.phar http://files.magerun.net/n98-magerun-latest.phar
     sudo chmod +x ./n98-magerun.phar
@@ -33,3 +33,7 @@ Do these things before proceeding
     cd ~/.n98-magerun/modules/ && sudo git clone https://github.com/kalenjordan/magerun-addons.git
     cd ~/.n98-magerun/modules/ && sudo git clone https://github.com/steverobbins/magescan
     cd ~/.n98-magerun/modules/ && sudo git clone https://github.com/AOEpeople/mpmd.git
+
+Useful links:
+*https://github.com/netz98/n98-magerun/wiki/Commands
+*https://github.com/kalenjordan/magerun-addons
