@@ -24,7 +24,7 @@
     OR
     sudo a2ensite locals.conf (if locals.conf hasn't been enabled yet)
 
-### Add site to /var/etc/hosts
+### Add site to /etc/hosts
     # yoursite
     142.54.230.252 yoursite.dev www.yoursite.dev
 
