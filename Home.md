@@ -1,5 +1,6 @@
 Welcome to the ubuntu wiki!
 
+## Add site to /etc/apache2/sites-available/locals.conf
     <VirtualHost *:80>
         ServerAdmin admin@yoursite.com
         ServerName yoursite.com
