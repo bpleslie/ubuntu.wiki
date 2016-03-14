@@ -19,6 +19,11 @@ Do these things before proceeding
     cd /var/www/
     sudo chown -R user:user .
 
+### Enable Apache rewrites & headers
+    sudo a2enmod rewrite
+    sudo a2enmod headers
+    sudo service apache2 restart
+
 ### Install Magerun
     cd /var/www/
     curl -L -o n98-magerun.phar http://files.magerun.net/n98-magerun-latest.phar
