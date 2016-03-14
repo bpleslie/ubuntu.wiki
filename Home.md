@@ -14,3 +14,7 @@ Welcome to the ubuntu wiki!
         ErrorLog ${APACHE_LOG_DIR}/error.log
         CustomLog ${APACHE_LOG_DIR}/access.log combined
     </VirtualHost>
+
+### Add site to /var/etc/hosts
+    # yoursite
+    142.54.230.252 yoursite.dev www.yoursite.dev
