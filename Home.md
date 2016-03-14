@@ -1,5 +1,9 @@
 Welcome to the ubuntu wiki!
 
+### Set apache run user & group
+    sudo vim /etc/apache2/envvars
+    Change 'www-data' to user
+
 ### Make directory for new site
     sudo mkdir /var/www/yoursite
 
