@@ -20,3 +20,13 @@ Should only be necessary once
 ### Set permissions on sites directory (if needed)
     cd /var/www/
     sudo chown -R user:user .
+
+### Install Magerun
+    cd /var/www/
+    curl -L -o n98-magerun.phar http://files.magerun.net/n98-magerun-latest.phar
+    sudo chmod +x ./n98-magerun.phar
+    sudo cp ./n98-magerun.phar /usr/local/bin/
+    sudo mkdir ~/.n98-magerun/ && sudo mkdir ~/.n98-magerun/modules/
+    cd ~/.n98-magerun/modules/ && sudo git clone https://github.com/kalenjordan/magerun-addons.git
+    cd ~/.n98-magerun/modules/ && sudo git clone https://github.com/steverobbins/magescan
+    cd ~/.n98-magerun/modules/ && sudo git clone https://github.com/AOEpeople/mpmd.git
