@@ -5,8 +5,8 @@ Welcome to the ubuntu wiki!
         ServerAdmin admin@yoursite.com
         ServerName yoursite.com
         ServerAlias www.yoursite.com
-        DocumentRoot /var/www/html	
-        <Directory /var/www/html/>
+        DocumentRoot /var/www/yoursite	
+        <Directory /var/www/yoursite/>
             Options Indexes FollowSymLinks
             AllowOverride All
             Require all granted
