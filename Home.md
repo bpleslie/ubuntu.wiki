@@ -33,3 +33,11 @@ Should only be necessary once
 ### Add site to /var/etc/hosts
     # yoursite
     142.54.230.252 yoursite.dev www.yoursite.dev
+
+### Import database
+    mysql -u root yoursite < db_dump.sql
+
+### Change base URLs
+    select * from core_config_data where path like '%base_url%';
+    update core_config_data set value = 'http://www.yoursite.dev' where path like '%base_url%';
+
