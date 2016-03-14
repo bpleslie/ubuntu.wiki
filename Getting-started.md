@@ -8,6 +8,10 @@ Do these things before proceeding
     sudo apt-get upgrade
     sudo apt-get install mysql-server-5.6
 
+### Install & enable mcrypt
+    sudo apt-get install php5-mcrypt php5-curl php5-gd libcurl3 php5-intl php5-xsl
+    sudo php5enmod mcrypt
+
 ### Set apache run user & group
     sudo vim /etc/apache2/envvars
     Change 'www-data' to user for APACHE_RUN_USER & APACHE_RUN_GROUP
