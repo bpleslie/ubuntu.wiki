@@ -1,5 +1,14 @@
 Welcome to the ubuntu wiki!
 
+### Make directory for new site
+    sudo mkdir /var/www/yoursite
+
+### Copy site files to /var/www/yoursite
+    git clone github.com/user/repo /var/www/yoursite
+
+### Set permissions on new directory (if needed)
+    sudo chown -R user:user .
+
 ### Add site to /etc/apache2/sites-available/locals.conf
     <VirtualHost *:80>
         ServerAdmin admin@yoursite.com
