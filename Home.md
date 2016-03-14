@@ -30,6 +30,11 @@ Should only be necessary once
         CustomLog ${APACHE_LOG_DIR}/access.log combined
     </VirtualHost>
 
+### Update Apache
+    sudo service apache2 reload
+    OR
+    sudo a2ensite locals.conf (if locals.conf hasn't been enabled yet)
+
 ### Add site to /var/etc/hosts
     # yoursite
     142.54.230.252 yoursite.dev www.yoursite.dev
