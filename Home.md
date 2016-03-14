@@ -1,6 +1,7 @@
 Welcome to the ubuntu wiki!
 
 ### Set apache run user & group
+Should only be necessary once
     sudo vim /etc/apache2/envvars
     Change 'www-data' to user
 
