@@ -49,3 +49,6 @@ Useful links:
 * https://github.com/kalenjordan/magerun-addons
 
 ## Optional
+
+Run Windows applications within Ubuntu
+    sudo apt-get install wine
