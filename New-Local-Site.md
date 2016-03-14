@@ -21,8 +21,6 @@
 
 ### Update Apache
     sudo service apache2 reload
-    OR
-    sudo a2ensite locals.conf (if locals.conf hasn't been enabled yet)
 
 ### Add site to /etc/hosts
     # yoursite
