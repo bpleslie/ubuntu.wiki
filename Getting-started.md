@@ -1,5 +1,13 @@
 Do these things before proceeding
 
+### Install LAMP stack
+    sudo apt-get install lamp-server^
+
+### Update MySQL (required for use w/ Magento 2)
+    sudo apt-get update
+    sudo apt-get upgrade
+    sudo apt-get install mysql-server-5.6
+
 ### Set apache run user & group
 Should only be necessary once
 
