@@ -9,4 +9,6 @@ Should only be necessary once
 ### Add SSH key to SSH agent (for GitHub)
     ssh-add ~/.ssh/id_rsa
 
-
+### Set permissions on sites directory (if needed)\
+    cd /var/www/
+    sudo chown -R user:user .
