@@ -28,6 +28,11 @@ Do these things before proceeding
     sudo a2enmod headers
     sudo service apache2 restart
 
+### Create config file for local environments
+    cd /etc/apache2/sites-available
+    touch locals.conf
+    sudo a2ensite locals
+
 ### Install Magerun & add-ons
     cd /var/www/
     curl -L -o n98-magerun.phar http://files.magerun.net/n98-magerun-latest.phar
