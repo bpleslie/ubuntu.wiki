@@ -36,5 +36,5 @@ Do these things before proceeding
 
 Useful links:
 
-*https://github.com/netz98/n98-magerun/wiki/Commands
-*https://github.com/kalenjordan/magerun-addons
+* https://github.com/netz98/n98-magerun/wiki/Commands
+* https://github.com/kalenjordan/magerun-addons
