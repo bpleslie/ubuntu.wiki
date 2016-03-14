@@ -4,7 +4,7 @@ Welcome to the ubuntu wiki!
 Should only be necessary once
 
     sudo vim /etc/apache2/envvars
-    Change 'www-data' to user
+    Change 'www-data' to user for APACHE_RUN_USER & APACHE_RUN_GROUP
 
 ### Make directory for new site
     sudo mkdir /var/www/yoursite
