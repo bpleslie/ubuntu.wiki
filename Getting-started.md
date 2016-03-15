@@ -54,6 +54,7 @@ Run Windows applications within Ubuntu
     sudo apt-get install wine
 
 Add colors and git branch to terminal
+
     vim ~/.bashrc
 
     (Paste in the bottom of .bashrc)
