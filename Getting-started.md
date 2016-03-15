@@ -54,6 +54,7 @@ Run Windows applications within Ubuntu
     sudo apt-get install wine
 
 Add colors and git branch to terminal
+
     # Add git branch if its present to PS1
     parse_git_branch() {
      git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/(\1)/'
