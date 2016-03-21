@@ -29,6 +29,11 @@
 ### Import database
     mysql -u root yoursite < db_dump.sql
 
+### Add Definer User (may not be necessary)
+    create user 'yoursite'@'localhost';
+    grant all privileges on yoursite.* to 'yoursite'@'localhost';
+    flush privileges;
+
 ### Change base URLs
     select * from core_config_data where path like '%base_url%';
     update core_config_data set value = 'http://www.yoursite.dev' where path like '%base_url%';
