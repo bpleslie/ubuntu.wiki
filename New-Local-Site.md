@@ -2,7 +2,7 @@
     sudo mkdir /var/www/yoursite
 
 ### Copy site files to /var/www/yoursite
-    git clone github.com/user/repo /var/www/yoursite
+    sudo git clone github.com/user/repo /var/www/yoursite
 
 ### Add site to /etc/apache2/sites-available/locals.conf
     <VirtualHost *:80>
