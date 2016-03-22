@@ -35,5 +35,11 @@
     flush privileges;
 
 ### Change base URLs
+    # Magerun
+    n98-magerun.phar sys:store:config:base-url:list
+    n98-magerun.phar sys:store:config:base-url:set
+    # (make sure the secure URL isn't using https)
+
+    # MySQL
     select * from core_config_data where path like '%base_url%';
     update core_config_data set value = 'http://www.yoursite.dev' where path like '%base_url%';
