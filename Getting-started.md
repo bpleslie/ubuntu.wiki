@@ -39,6 +39,7 @@ Do these things before proceeding
     sudo chmod +x ./n98-magerun.phar
     sudo cp ./n98-magerun.phar /usr/local/bin/
     sudo mkdir ~/.n98-magerun/ && sudo mkdir ~/.n98-magerun/modules/
+    cd ~/.n98-magerun/modules/ && sudo git clone https://github.com/peterjaap/magerun-addons.git pj-addons
     cd ~/.n98-magerun/modules/ && sudo git clone https://github.com/kalenjordan/magerun-addons.git
     cd ~/.n98-magerun/modules/ && sudo git clone https://github.com/steverobbins/magescan
     cd ~/.n98-magerun/modules/ && sudo git clone https://github.com/AOEpeople/mpmd.git
