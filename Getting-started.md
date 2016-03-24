@@ -8,6 +8,7 @@ Do these things before proceeding
     sudo apt-get update
     sudo apt-get upgrade
     sudo apt-get install mysql-server-5.6
+    # (still no password)
 
 ### Install & enable mcrypt
     sudo apt-get install php5-mcrypt php5-curl php5-gd libcurl3 php5-intl php5-xsl
