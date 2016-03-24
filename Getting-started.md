@@ -37,12 +37,13 @@ Do these things before proceeding
 
 ### Create config file for local environments
     cd /etc/apache2/sites-available
-    touch locals.conf
+    sudo touch locals.conf
     sudo a2ensite locals
+    sudo service apache2 reload
 
 ### Install Magerun & add-ons
     cd /var/www/
-    curl -L -o n98-magerun.phar http://files.magerun.net/n98-magerun-latest.phar
+    sudo curl -L -o n98-magerun.phar http://files.magerun.net/n98-magerun-latest.phar
     sudo chmod +x ./n98-magerun.phar
     sudo cp ./n98-magerun.phar /usr/local/bin/
     sudo mkdir ~/.n98-magerun/ && sudo mkdir ~/.n98-magerun/modules/
