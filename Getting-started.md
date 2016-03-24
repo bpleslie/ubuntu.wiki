@@ -31,6 +31,7 @@ Do these things before proceeding
 
 ### Enable Apache rewrites & headers
     sudo a2enmod rewrite
+    sudo service apache2 restart
     sudo a2enmod headers
     sudo service apache2 restart
 
