@@ -14,6 +14,9 @@ Do these things before proceeding
     sudo apt-get install php5-mcrypt php5-curl php5-gd libcurl3 php5-intl php5-xsl
     sudo php5enmod mcrypt
 
+### Install Postfix (email)
+    sudo apt-get install postfix
+
 ### Install vim
     # (you know you want to)
     sudo apt-get install vim
