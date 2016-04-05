@@ -94,4 +94,8 @@ Install Xdebug
     sudo apt-get install php-pear
     sudo apt-get install php5-dev
     sudo pecl install xdebug
+    sudo bash
+    echo "zend_extension=/usr/lib/php5/20121212/xdebug.so" >> /etc/php5/apache2/php.ini
+    echo "xdebug.remote_enable = 1" >> /etc/php5/apache2/php.ini
+    echo "xdebug.remote_connect_back = 1" >> /etc/php5/apache2/php.ini
     
