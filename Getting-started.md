@@ -90,6 +90,7 @@ Install Redis
 
 Install Xdebug
 
+    # http://www.magentotips.info/useful-extras/setting-xdebug-phpstorm/#.VwQRKnUrJcY
     sudo apt-get install php-pear
     sudo apt-get install php5-dev
     sudo pecl install xdebug
