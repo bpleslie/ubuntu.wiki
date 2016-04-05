@@ -80,8 +80,11 @@ Add colors and git branch to terminal
     unset color_prompt force_color_prompt
 
 Install Redis
-
+    
+    # http://blog.gaiterjones.com/magento-redis-system-session-and-full-page-cache-management-solution/
     sudo apt-get update
     sudo apt-get upgrade
     sudo apt-get install redis-server
+    sudo apt-get install php5-redis
+
     
