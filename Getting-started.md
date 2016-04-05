@@ -86,5 +86,6 @@ Install Redis
     sudo apt-get upgrade
     sudo apt-get install redis-server
     sudo apt-get install php5-redis
+    sudo php5enmod redis
 
     
