@@ -98,4 +98,5 @@ Install Xdebug
     echo "zend_extension=/usr/lib/php5/20121212/xdebug.so" >> /etc/php5/apache2/php.ini
     echo "xdebug.remote_enable = 1" >> /etc/php5/apache2/php.ini
     echo "xdebug.remote_connect_back = 1" >> /etc/php5/apache2/php.ini
+    sudo service apache2 restart
     
