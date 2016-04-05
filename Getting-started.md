@@ -88,4 +88,9 @@ Install Redis
     sudo apt-get install php5-redis
     sudo php5enmod redis
 
+Install Xdebug
+
+    sudo apt-get install php-pear
+    sudo apt-get install php5-dev
+    sudo pecl install xdebug
     
