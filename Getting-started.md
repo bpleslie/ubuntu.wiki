@@ -15,6 +15,7 @@ Do these things before proceeding
     sudo php5enmod mcrypt
 
 ### Install Postfix (email)
+    # https://help.ubuntu.com/community/Postfix
     sudo apt-get install postfix
 
 ### Install vim
